@@ -17,4 +17,4 @@ This is an overview of topics mentioned in the README.
 - [About using the project](https://github.com/stetera/rtneat_godot/wiki/Using-rtNEAT-for-Godot)
 
 ### What are the demos?
-- [About the demos](https://github.com/stetera/rtneat_godot/wiki/Demos)
+- [About the demos](https://github.com/stetera/rtneat_godot/wiki/About-the-Demos)
