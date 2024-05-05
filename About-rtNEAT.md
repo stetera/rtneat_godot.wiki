@@ -17,10 +17,10 @@ Main Points of rtNEAT (Real-Time NeuroEvolution of Augmenting Topologies)
 
 **Continuous Evolution:** Unlike traditional algorithms that require periodic updates and resets, rtNEAT is designed for real-time applications. It continuously evolves neural networks while the system is running, enabling immediate adaptation to changing conditions without pausing or restarting the environment.
 
-**Population Management: **rtNEAT maintains a population of neural networks that compete and evolve simultaneously. Each network is constantly evaluated based on its performance, and those that underperform are replaced by the offspring of more successful networks. This process ensures ongoing optimization and adaptation of the networks.
+**Population Management:** rtNEAT maintains a population of neural networks that compete and evolve simultaneously. Each network is constantly evaluated based on its performance, and those that underperform are replaced by the offspring of more successful networks. This process ensures ongoing optimization and adaptation of the networks.
 
-**Real-Time Adaptation: **The algorithm’s capability to adapt in real time makes it suitable for dynamic environments such as interactive games or simulations where conditions can change unpredictably and frequently.
+**Real-Time Adaptation:** The algorithm’s capability to adapt in real time makes it suitable for dynamic environments such as interactive games or simulations where conditions can change unpredictably and frequently.
 
-**Speciation: **rtNEAT employs a speciation mechanism to protect new and potentially beneficial neural network structures. By grouping similar networks into species, rtNEAT reduces the risk of innovative but initially underperforming networks being prematurely eliminated.
+**Speciation:** rtNEAT employs a speciation mechanism to protect new and potentially beneficial neural network structures. By grouping similar networks into species, rtNEAT reduces the risk of innovative but initially underperforming networks being prematurely eliminated.
 
-**Genetic Diversity: **Through its evolutionary process, rtNEAT promotes genetic diversity within the population. This diversity is crucial for exploring a variety of network architectures and solutions, enhancing the system’s ability to adapt and evolve effectively over time.
+**Genetic Diversity:** Through its evolutionary process, rtNEAT promotes genetic diversity within the population. This diversity is crucial for exploring a variety of network architectures and solutions, enhancing the system’s ability to adapt and evolve effectively over time.
