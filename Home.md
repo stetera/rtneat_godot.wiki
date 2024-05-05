@@ -7,8 +7,14 @@ This is an overview of topics mentioned in the README.
 
 ### Where to find the engine?
 - Official Website: https://godotengine.org/
-- Wiki page: About Godot
+- About Godot
 
-### What is NEAT and rtNEAT:
+### What is NEAT and rtNEAT?
 - Original paper: [NEAT PDF](http://nn.cs.utexas.edu/downloads/papers/stanley.ec02.pdf)
-- Wiki page: [About rtNEAT](https://github.com/stetera/rtneat_godot/wiki/About-rtNEAT)
+- [About rtNEAT](https://github.com/stetera/rtneat_godot/wiki/About-rtNEAT)
+
+### How to use this for a project?
+- [About using the project](https://github.com/stetera/rtneat_godot/wiki/Using-rtNEAT-for-Godot)
+
+### What are the demos?
+- [About the demos](https://github.com/stetera/rtneat_godot/wiki/Demos)
