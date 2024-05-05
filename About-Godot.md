@@ -1,5 +1,7 @@
 This sections briefly describes Godot. If you are already familiar with Godot, then there's no need to read further. 
 
+Godot is an open-source game engine that facilitates the creation of 2D and 3D games. It supports various operating systems including Windows, macOS, Linux, Android, iOS, and HTML5. Godot features a scene system for organizing game elements and GDScript, a Python-like language tailored for game development. This engine is designed to provide developers with the tools necessary for game creation without relying on external software.
+
 ### Godot Game Engine
 
 **Engine: [GodotEngine](https://godotengine.org/)** <br>
