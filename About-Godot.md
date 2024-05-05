@@ -8,7 +8,7 @@ Godot is an open-source game engine that facilitates the creation of 2D and 3D g
 Godot is an open-source, multi-platform game engine used to create 2D and 3D games. It supports a range of operating systems, including Windows, macOS, Linux, Android, iOS, and HTML5, making it a practical choice for developers looking to target multiple platforms.
 
 **Scenes**
-The engine utilizes a scene system where everything, from individual sprites to complete levels, is built as a scene. This structure allows for high levels of modularity, enabling developers to reuse components and manage complex hierarchies with greater ease. Godot includes GDScript, a Python-like scripting language that simplifies coding by offering a balance between user-friendliness and functionality, appropriate for both novice and experienced programmers.
+The engine utilizes a scene system where everything, from individual sprites to complete levels, is built as a scene. This structure allows for high levels of modularity, enabling developers to reuse components and manage complex hierarchies with greater ease. Godot includes GDScript, a Python-like scripting language that simplifies coding by offering a balance between user-friendliness and functionality, appropriate for both novice and experienced programmers. Godot also has support for C#, but as of early 2024 documentation for using Godot with C# can be lacking in certain areas.
 
 **Signals**
 The engine also features a signal system, an event-driven framework that helps reduce the coupling between game components. This system allows objects to emit signals that other objects can respond to, simplifying the management of interactions and events in a game's architecture.
