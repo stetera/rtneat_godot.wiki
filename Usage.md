@@ -7,11 +7,15 @@ Download the Zip file and extract it (or any other preferred method). Open Godot
 ![image](https://github.com/stetera/rtneat_godot/assets/167725988/60121713-3287-46cf-a02f-807b68dce1e6)
 
 
+***
+
 
 This should result in the project getting imported and loaded. The project can be launched with the Play button at the top-right of the screen. 
 ![image](https://github.com/stetera/rtneat_godot/assets/167725988/46cb188d-3471-4080-8899-23b8d746dd5e)
 
 
+
+***
 
 
 
