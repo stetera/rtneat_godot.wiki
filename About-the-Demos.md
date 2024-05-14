@@ -21,3 +21,8 @@ When starting the simulation, three buttons are provided on the HUD at the top. 
 The goal of the XOR demo is to demonstrate that the algorithm is capable of finding a solution if one exists. While the demo is running, the best-performing Genome is displayed. Once a fitness of 3.99 is reached, the simulation is frozen and the best-performing member is displayed, as the program cycles through all inputs and displays their corresponding outputs. 
 
 ![image](https://github.com/stetera/rtneat_godot/assets/167725988/f6846a00-49c0-433b-928f-6a7c9c738e35)
+
+The representation of the corresponding genome is then also printed into the output of the engine.
+
+![image](https://github.com/stetera/rtneat_godot/assets/167725988/9cb11ca5-f437-4600-b12a-52f5c1c61994)
+
